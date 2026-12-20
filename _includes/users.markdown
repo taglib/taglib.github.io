@@ -6,6 +6,7 @@
 |[Amazon Kindle](https://www.amazon.com/kindle/)|eBook Reader|
 |[Amazon Music](https://music.amazon.com/)|Music Player and Store|
 |[Pro Tools](https://www.avid.com/pro-tools)|Digital Audio Workstation|
+|[Parole](https://docs.xfce.org/apps/parole/start)|GTK and GStreamer based media player for Xfce|
 |[Native Instruments Traktor](https://www.native-instruments.com/traktormicrosite/)|Profesional DJing Software|
 |[Native Instruments Battery](https://www.native-instruments.com/en/products/komplete/drums/battery-4/)|Drum Sampler|
 |[Mixxx](https://mixxx.org/)|DJing Software|
